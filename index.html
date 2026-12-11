@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXPENSE TRACKER SYSTEM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>EXPENSE TRACKER</h2>
+        <div class="inside">
+            <h3>YOUR BALANCE</h3>
+            <h1 id="balance-income">$0.00</h1>
+        </div>
+
+        <div class="income-expense">
+            <div>
+                <h3>Income</h3>
+                <h4 id="income" class="plus">+$50.00</h4>
+            </div>
+
+            <div>
+                <h3>Expense</h3>
+                <h4 id="expense" class="minus">-$50.00</h4>
+            </div>
+        </div>
+        <p style="margin-left: 10px;">Add Transaction</p>
+        <form id="form">
+            <input type="text" placeholder="Enter description..." required id="text" class="in">
+            <input type="text" placeholder="Enter the amount..." required id="amount" class="in">
+            <button>Add Transaction</button>
+        </form>
+        <h3>History</h3>
+        <ul class="list" id="list"></ul>
+    </div>
+
+    <script src="style.js"></script>
+</body>
+</html>
